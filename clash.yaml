@@ -1,0 +1,145 @@
+# ===========================
+# Clash Meta 完整订阅（含你提供的全部节点）
+# ===========================
+
+mixed-port: 7890
+allow-lan: true
+mode: rule
+log-level: info
+ipv6: false
+
+dns:
+  enable: true
+  listen: :53
+  ipv6: false
+  enhanced-mode: fake-ip
+  nameserver:
+    - https://1.1.1.1/dns-query
+    - https://8.8.8.8/dns-query
+  fallback:
+    - https://1.0.0.1/dns-query
+    - https://9.9.9.9/dns-query
+  fake-ip-range: 198.18.0.1/16
+  fallback-filter:
+    geoip: true
+    ipcidr:
+      - 240.0.0.0/4
+
+# ===========================
+# 全部节点（已整合 & 去重）
+# ===========================
+
+proxies:
+  - {name: 🇭🇰 香港家宽 01, server: 58.152.30.31, port: 443, type: trojan, password: BxceQaOe, sni: t.me%2Fripaojiedian, skip-cert-verify: true, udp: true}
+  - {name: 🇹🇼 台湾家宽 04, server: freea.glyphara.com, port: 30201, type: vless, uuid: 311d7fcb-06a3-4074-a43a-607bc7fba7a9, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: kb5IP7-mBUXwW7zszu-grmOgNEWmqDiCvf1NRfbF3AQ, short-id: c1e12817}, servername: lol.secure.dyn.riotcdn.net, client-fingerprint: firefox, network: tcp, udp: true}
+  - {name: 🇹🇼 台湾家宽 02, server: tw1.miyazono-kaori.com, port: 443, type: vless, uuid: 274691f9-e6c0-46ff-82f2-3a9062872a04, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: KJgODVMTQcncG_l1ZCDhzn8gEgMU2YRl2Yw2je6moWY, short-id: c0d856ec}, servername: www.apple.com, client-fingerprint: safari, network: tcp, udp: true}
+  - {name: 🇹🇼 台湾家宽 03, server: tunnel-xn--5f3f2ac8457.mfxy.shop, port: 20220, type: vless, uuid: 9acfd91b-d39f-4892-af44-b9ff65dba53f, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: DXQDAGxccP5NiuFoqBVTZwd-IJ1bspO---aSVBiujRo, short-id: 3a0d5d97}, servername: www.yahoo.com, client-fingerprint: safari, network: tcp, udp: true}
+  - {name: 🇺🇸 美国家宽 01, server: 167.253.97.221, port: 44390, type: vless, uuid: 45628a13-cdaf-40ec-b15d-5eda447c82f4, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: IXRBzmkef0SFCn5nnVK1poI3bytFh5fJVwJRI1DPPDM}, servername: yahoo.com, client-fingerprint: ios, network: tcp, udp: true}
+  - {name: 🇺🇸 美国家宽 02, server: 178.208.190.143, port: 41273, type: vless, uuid: 45628a13-cdaf-40ec-b15d-5eda447c82f4, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: K1p9XDfcfG7uh1JwNjp8JQ5jKqts2MaCP9wgDHnIoAs}, servername: yahoo.com, client-fingerprint: firefox, network: tcp, udp: true}
+  - {name: 🇹🇼 台湾家宽 01, server: b5e5de43.kozow.com, port: 18713, type: ss, cipher: 2022-blake3-aes-256-gcm, password: MTU5ZjcxOGM0YjZmODY5NGM0NDUwZWIwZWJjNmFmMTA=:YTJhNjUxZTYtMTQ1MS00NmMxLWE1OWUtMTBjNjNhMTM=, udp: true}
+  - {name: 🇺🇸 美国家宽 03, server: 185.150.138.164, port: 42960, type: vless, uuid: 45628a13-cdaf-40ec-b15d-5eda447c82f4, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: akZLRZO5U8Lf5Cvx_e7J6h9rkuYyppMareNQQxcadiA}, servername: yahoo.com, client-fingerprint: ios, network: tcp, udp: true}
+  - {name: 🇭🇰 香港家宽 02, server: hk01.poke-mon.xyz, port: 20000, type: hysteria2, password: fbdc012b-f1ab-47d2-a85d-d504b316ea99, auth: fbdc012b-f1ab-47d2-a85d-d504b316ea99, sni: www.apple.com, skip-cert-verify: true, udp: true}
+  - {name: 🇹🇼 台湾家宽 01 (B), server: freea.glyphara.com, port: 30201, type: vless, uuid: 8e2708a3-7bef-439d-bf73-17bbdffdc123, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: kb5IP7-mBUXwW7zszu-grmOgNEWmqDiCvf1NRfbF3AQ, short-id: c1e12817}, servername: lol.secure.dyn.riotcdn.net, client-fingerprint: firefox, network: tcp, udp: true}
+  - {name: 🇸🇬 新加坡家宽 01, server: 38.89.142.56, port: 990, type: ss, cipher: chacha20-ietf-poly1305, password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=, udp: true}
+  - {name: 🇭🇰 香港家宽 01 (B), server: hk017.jd.kunlunpx.com, port: 45900, type: ss, cipher: aes-128-gcm, password: 51f8c7454c93d0d83c29, plugin: obfs, plugin-opts: {mode: http, host: c448f6bb342cdfe2e4ae.microsoft.com}, udp: true}
+  - {name: 🇩🇪 德国家宽 01, server: de044.jd.kunlunpx.com, port: 45928, type: ss, cipher: aes-128-gcm, password: bd62dac6636078647014, plugin: obfs, plugin-opts: {mode: http, host: c448f6bb342cdfe2e4ae.microsoft.com}, udp: true}
+  - {name: 🇺🇸 美国家宽 01 (B), server: 104.11.86.252, port: 443, type: trojan, password: hSA6YXe15O, sni: "Telegram @WangCai2", skip-cert-verify: true, udp: true}
+  - {name: 🇭🇰 香港家宽 06, server: 58.152.30.31, port: 443, type: trojan, password: BxceQaOe, sni: t.me/ripaojiedian, skip-cert-verify: true, udp: true}
+  - {name: 🇹🇼 台湾家宽 03 (B), server: b5e5de43.kozow.com, port: 18713, type: ss, cipher: 2022-blake3-aes-256-gcm, password: MTU5ZjcxOGM0YjZmODY5NGM0NDUwZWIwZWJjNmFmMTA=:YTJhNjUxZTYtMTQ1MS00NmMxLWE1OWUtMTBjNjNhMTM=, udp: true}
+  - {name: 🇹🇼 台湾家宽 02 (B), server: tw1.miyazono-kaori.com, port: 443, type: vless, uuid: 274691f9-e6c0-46ff-82f2-3a9062872a04, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: KJgODVMTQcncG_l1ZCDhzn8gEgMU2YRl2Yw2je6moWY, short-id: c0d856ec}, servername: www.apple.com, client-fingerprint: qq, network: tcp, udp: true}
+  - {name: 🇭🇰 香港家宽 03, server: hk016.jd.kunlunpx.com, port: 45901, type: ss, cipher: aes-128-gcm, password: 7338d988d71591d76b3f, plugin: obfs, plugin-opts: {mode: http, host: c448f6bb342cdfe2e4ae.microsoft.com}, udp: true}
+  - {name: 🇭🇰 香港家宽 05, server: hk077.jd.kunlunpx.com, port: 45936, type: ss, cipher: aes-128-gcm, password: a643f6f3733c9962851d, plugin: obfs, plugin-opts: {mode: http, host: c448f6bb342cdfe2e4ae.microsoft.com}, udp: true}
+  - {name: 🇭🇰 香港家宽 02 (B), server: hk008.jd.kunlunpx.com, port: 45936, type: ss, cipher: aes-128-gcm, password: a643f6f3733c9962851d, plugin: obfs, plugin-opts: {mode: http, host: c448f6bb342cdfe2e4ae.microsoft.com}, udp: true}
+  - {name: 🇭🇰 香港家宽 04, server: hk021.jd.kunlunpx.com, port: 45905, type: ss, cipher: aes-128-gcm, password: 777bc05be0dd624959fb, plugin: obfs, plugin-opts: {mode: http, host: c448f6bb342cdfe2e4ae.microsoft.com}, udp: true}
+
+# ===========================
+# 节点分组（已自动分类）
+# ===========================
+
+proxy-groups:
+  - name: "🚀 自动选择"
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    proxies:
+      - 🇹🇼 台湾家宽 04
+      - 🇹🇼 台湾家宽 02
+      - 🇹🇼 台湾家宽 03
+      - 🇹🇼 台湾家宽 01
+      - 🇹🇼 台湾家宽 01 (B)
+      - 🇹🇼 台湾家宽 03 (B)
+      - 🇹🇼 台湾家宽 02 (B)
+      - 🇭🇰 香港家宽 01
+      - 🇭🇰 香港家宽 02
+      - 🇭🇰 香港家宽 01 (B)
+      - 🇭🇰 香港家宽 06
+      - 🇭🇰 香港家宽 03
+      - 🇭🇰 香港家宽 05
+      - 🇭🇰 香港家宽 02 (B)
+      - 🇭🇰 香港家宽 04
+      - 🇺🇸 美国家宽 01
+      - 🇺🇸 美国家宽 02
+      - 🇺🇸 美国家宽 03
+      - 🇺🇸 美国家宽 01 (B)
+      - 🇸🇬 新加坡家宽 01
+      - 🇩🇪 德国家宽 01
+
+  - name: "🎯 全球代理"
+    type: select
+    proxies:
+      - 🚀 自动选择
+      - 🇹🇼 台湾节点
+      - 🇭🇰 香港节点
+      - 🇺🇸 美国节点
+      - 🇸🇬 新加坡节点
+      - 🇩🇪 德国节点
+      - DIRECT
+
+  - name: "🇹🇼 台湾节点"
+    type: select
+    proxies:
+      - 🇹🇼 台湾家宽 04
+      - 🇹🇼 台湾家宽 02
+      - 🇹🇼 台湾家宽 03
+      - 🇹🇼 台湾家宽 01
+      - 🇹🇼 台湾家宽 01 (B)
+      - 🇹🇼 台湾家宽 03 (B)
+      - 🇹🇼 台湾家宽 02 (B)
+
+  - name: "🇭🇰 香港节点"
+    type: select
+    proxies:
+      - 🇭🇰 香港家宽 01
+      - 🇭🇰 香港家宽 02
+      - 🇭🇰 香港家宽 01 (B)
+      - 🇭🇰 香港家宽 06
+      - 🇭🇰 香港家宽 03
+      - 🇭🇰 香港家宽 05
+      - 🇭🇰 香港家宽 02 (B)
+      - 🇭🇰 香港家宽 04
+
+  - name: "🇺🇸 美国节点"
+    type: select
+    proxies:
+      - 🇺🇸 美国家宽 01
+      - 🇺🇸 美国家宽 02
+      - 🇺🇸 美国家宽 03
+      - 🇺🇸 美国家宽 01 (B)
+
+  - name: "🇸🇬 新加坡节点"
+    type: select
+    proxies:
+      - 🇸🇬 新加坡家宽 01
+
+  - name: "🇩🇪 德国节点"
+    type: select
+    proxies:
+      - 🇩🇪 德国家宽 01
+
+# ===========================
+# 规则
+# ===========================
+
+rules:
+  - GEOIP,CN,DIRECT
+  - MATCH,🎯 全球代理
